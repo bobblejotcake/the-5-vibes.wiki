@@ -2,7 +2,7 @@
 - In the beginning, we decided to gather interview data, survey and probe data. 
 
 ## Brainstorming
-- From user research, we did a brainstorming activity to quickly identify . This was done by quick
+- From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas seperate within 5 minutes and then focusing on which ideas we think could work. We were inspired by the Reactable idea alongside ____
 
 ## Lo-Fi Prototype Round 1
 - Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within a 
