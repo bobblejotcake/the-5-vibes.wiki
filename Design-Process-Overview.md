@@ -6,7 +6,7 @@
 
 ## Lo-Fi Prototype Round 1
 - Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within a 
-<img width="1537" height="2048" alt="LoFi1" src="https://github.com/user-attachments/assets/a3f93417-38bb-4e0b-8ea3-f9823369310c" />
+<img width="500" height="1000" alt="LoFi1" src="https://github.com/user-attachments/assets/a3f93417-38bb-4e0b-8ea3-f9823369310c" />
 <img width="1537" height="2048" alt="Lofi2" src="https://github.com/user-attachments/assets/d90ecc44-28ee-4e2c-af1d-5da69ee738be" />
 <img width="1537" height="2048" alt="LoFi3" src="https://github.com/user-attachments/assets/b1d6c64a-078a-41ad-8b36-b80eed7389be" />
 
