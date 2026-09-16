@@ -26,3 +26,34 @@ Start to analyses interview for core values and stories.
 Lo-Fi wireframes - Finalizing the idea to showcase domain experts within the next week. -> to link with quotes and values from interviews.
 
 ## WK6
+### Current State:
+Put our ideas into wireframe and got them infront of 5 different stakeholders.
+
+
+### Outcomes:
+This round of lo-fi testing 
+
+### Next Steps:
+
+
+## WK7
+### Current State:
+Finalised our new lofi prototype by merging both ideas together. 
+
+### Outcomes:
+### Next Steps:
+
+
+## WK8
+### Current State:
+Recreated the mid-fi prototype and tested it with a small group.
+
+### Outcomes:
+- 
+
+### Next Steps:
+
+## WK9
+### Current State:
+### Outcomes:
+### Next Steps:
