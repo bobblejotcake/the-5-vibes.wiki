@@ -18,8 +18,8 @@
 
 ## Mid-Fi Prototype
 - For our mid-fi testing, we aimed to check if the size of the Da Dome would be sufficient and how multiple individuals will interact with it. This was done with two paper prototypes.
-<img width="500" height="700" alt="Paper1" src="https://github.com/user-attachments/assets/cdff0631-6509-473d-895a-792cc11314c3" />
-<img width="500" height="700" alt="Mid-Fi" src="https://github.com/user-attachments/assets/58341064-8c39-400b-bfa5-701713b1b1c3" />
+<img width="500" height="1000" alt="Paper1" src="https://github.com/user-attachments/assets/cdff0631-6509-473d-895a-792cc11314c3" />
+<img width="500" height="1000" alt="Mid-Fi" src="https://github.com/user-attachments/assets/58341064-8c39-400b-bfa5-701713b1b1c3" />
 
 
 ## Final Experience Requirements
