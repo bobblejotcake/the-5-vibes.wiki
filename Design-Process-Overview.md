@@ -1,8 +1,18 @@
-## User Research (Probe/Interviews/Survey)
-- In the beginning, we decided to gather interview data, survey and probe data. 
+## Our Domain
+Our domain is enhancing the experience of people within large scale music festivals to connect and interact with one another.
+
+## User Research (Probe/Interviews/Survey/Netography)
+- In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location.
+
+## Experience Requirements
+- Needs to be able to communicate between co-located "familiar" strangers
+- Needs to have a low barrier to entry
+- The experience should enable interactions between multiple strangers/groups 
+- The experience should _____
+
 
 ## Brainstorming
-- From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas seperate within 5 minutes and then focusing on which ideas we think could work. We were inspired by the Reactable idea alongside ____
+- From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas separately within 5 minutes and then focusing on which ideas we think could work. This initial brainstorming sessions generated two main ideas that we wanted to highlight.
 
 ## Lo-Fi Prototype Round 1
 - Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within a 
@@ -21,8 +31,3 @@
 <img width="900" height="700" alt="Mid-Fi" src="https://github.com/user-attachments/assets/58341064-8c39-400b-bfa5-701713b1b1c3" />
 
 
-## Final Experience Requirements
-- Needs to be resistant to the outside environment
--
--
--
