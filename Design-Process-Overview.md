@@ -101,7 +101,14 @@ P2 independently suggested "different stations, resting points… more checkpoin
 - Needs to be able to communicate between co-located "familiar" strangers
 - Needs to have a low barrier to entry
 - The experience should enable interactions between multiple strangers/groups 
-- The experience should _____
+- Needs to supports simultaneous multi user interaction
+- The experience should require no verbal communication to join in
+- The experience should be understandable without any instruction
+- The experience should reward increased participation (more people, better experience)
+- The experience should function as a landmark within the space
+- The experience should support real time, same place interaction
+- The experience should be physically accessible to a group of mixed heights
+- Needs to be safe for multiple people interacting with it at once
 
 
 ## Brainstorming
