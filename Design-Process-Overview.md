@@ -1,5 +1,5 @@
 ## Our Domain
-Our domain is enhancing the experience of people within large scale music festivals to connect and interact with one another. We arrived at this domain by ____.
+Our domain is enhancing the experience of familiar strangers within large scale music festivals to connect and interact with one another.
 
 ## User Research (Probe/Interviews/Survey)
 - In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location. The surveys and probes were conducted by Jasmine. Everyone participated in gathering interviews as shown below. 
@@ -37,36 +37,54 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 
 
 ## Experience Requirements
+From our initial findings, we were able to note an initial set of experience requirements.
+
 - Needs to be able to communicate between co-located "familiar" strangers
-- The experience should enable interactions between multiple strangers/groups 
+- The experience should enable interactions between multiple strangers/groups  (Stranger interaction)
 - Yet, allow for easy disengagements if need to disengage (Personal Space)
-- The experience should require no verbal communication to join in
 - The experience should be understandable without any instruction
-- The experience should reward increased participation (more people, better experience)
 - The experience should function as a landmark within the space
-- The experience should support real time, same place interaction
-- Needs to be safe for multiple people interacting with it at once
+- Needs to be safe for multiple people interacting with it at once. (Safety and Physical Comfort)
+- Should not rely only on sound due to the high amount of noise from the music festival.
+- Not rely on internet/phone connection due to unstable connection (network and phone unreliability)
 
 
 ## Brainstorming
-- From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas separately within 5 minutes and then focusing on which ideas we think could work. This initial brainstorming sessions generated two main ideas that we wanted to highlight.
+- From user research, we did a brainstorming activity to quickly identify potential social and mobile solutions. This was done by generating 5 ideas separately within 5 minutes and then focusing on which ideas we think could work. From these idea, we started to This initial brainstorming sessions generated two main ideas that we wanted to highlight.
 <img width="1056" height="700" alt="Brainstorming papers" src="https://github.com/user-attachments/assets/8273ce90-f0c5-462f-9b56-e3670a3ef321" />
 
 > Some of the brainstorming papers that would later be merged to form our two ideas.
 
+1.  The Ball (TM) - A throwable netball/dodgeball with embedded with a screen, camera and mic. This would be tossed into the mosh pit, where the next group of recipients see a message and record a new message to throw into the crowd.   
+2.  Musical Tables - A rectangular/circular table with different "pucks" that users could interact with to make music collaboratively.
+3.  Musical Photoboard - A wall that allows people to take photos and leave activity traces on the wall by leaving photos. These photos would then play songs for future groups.
+
 
 ## Lo-Fi Prototype Round 1
-- Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within _____. The diagrams and testing was created/conducted by Sean and Ella.
+- Our first round of Lo-Fi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would suit the needs within a music festival. The diagrams and testing was created/conducted by Sean and Ella. Lachie also helped with the user testing. We unfortunately forgot to showcase the third idea (Musical Photoboard) so that will be in Lo-Fi prototype round 2.
 
 <img width="500" height="700" alt="Lofi2" src="https://github.com/user-attachments/assets/d90ecc44-28ee-4e2c-af1d-5da69ee738be" />
 
 > Photo from our initial user testing. For the two solutions, the ball idea had an additional look and feel prototype while the musical table only had initial diagrams
 
 ### Lo-Fi Prototype findings
-- 
+- From the first round of testing, the two main ideas that were floated had very distinct pros and cons.
+
+For the Ball TM
+- It was deemed very novel and intriguing!
+- A lot of concerns about privacy (who controls the video), size of ball (needs to bigger so it does not fall in the cracks) and ____
+
+For the music table
+- People preferred the round table, make it more novel compared to rectangular.
+- People liked the concept of making music together... if it sounds nice...
+- Concerns on how users will know how to start to interact with it and worries that it might be too unfamiliar.
+Based on these findings, we want to combine the novel nature of the Ball, alongside the collaborative music making nature of the table. Thus, we made Da Dome!
 
 ## Lo-Fi Prototype Round 2
-- Our second round of testing involved checking on what our domain experts through of our role. Sean and Jasmine created the diagrams while Lily and Ella sourced the testing.
+- Our second round of testing involved testing our merged idea of Da Dome, alongside the accidentally forgotten idea of the musical photoboard. 
+- Da Dome is a circular dome that responds to your touch to play music in a group. This enhancement is planned to exist within the space inbetween music festivals as a chill space. As more people touch the dome, the more intricate the song becomes, alongside the specific segment lighting up.
+Sean and Jasmine created the diagrams while Lily and Ella sourced the testing.
+
 <img width="1056" height="735" alt="DaDomePicture" src="https://github.com/user-attachments/assets/e0f9acac-723a-42b7-855f-40757f6ee0fd" />
 < An example diagram explaining what DaDome does.
 
@@ -75,16 +93,22 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 > An alternative idea that was thought to also test. It was supposed to be tested in the previous round of Lo-Fi's but was accidentally left out.
 
 ### Lo-Fi Prototype Round 2 findings
-- 
+- Da Dome seemed to strike intrigue in our domain experts due to the colorful lights and interactive features.
+ - They did highlight concerns on groups hogging the interactive display.
+
+- Musical Photoboard seemed to confused our domain experts on how it works and what it tries to achieve.
+- Did not motivate the experts to use it, needed another factor to make it appealing.
 
 ## Framework
-Using the Designed Experiences for Collocated Interaction framework, we identified. This framework was specifically chosen because our intended enhancement is collocated and synchronous. This framework helps to highlight different perspectives 
+Alongside prototyping, the Designed Experiences for Collocated Interaction framework was used to help identify potential avenues that we did not consider before. This framework was specifically chosen because our intended enhancement is collocated and synchronous, in which this framework targets.
 
-<img width="1712" height="528" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
+The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was not used in the prototype
+
+<img width="1712" height="500" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
 
 
 ## Mid-Fi Prototype
-- For our mid-fi testing, we aimed to check if the size of the Da Dome would be sufficient and how multiple individuals will interact with it. This was done with two paper prototypes. The first paper prototype was used as a look and feel prototype, especially in terms of sizing the dome. We were unsure how big it would have to be ____.
+- For our mid-fi testing, we aimed to check if the size of the Da Dome would be sufficient and how multiple individuals will interact with it. This was done with two paper prototypes. The first paper prototype was used as a look and feel prototype, especially in terms of sizing the dome. We were unsure how big it would have to be to easily reach people with different heights.
 
 The second paper prototype was used to test the role, look and feel and a tiny bit of implementation of the prototype.
 <img width="900" height="700" alt="Paper1" src="https://github.com/user-attachments/assets/cdff0631-6509-473d-895a-792cc11314c3" />
@@ -92,9 +116,19 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 > Our first rough paper prototype. From this, we learnt that the dome should be a slightly bigger size and started to think about how touch detection would transfer.
 
 
-<img width="1359" height="759" alt="Testing Photo" src="https://github.com/user-attachments/assets/e572902f-b674-4b8b-b732-42ad80e9410b" />
+<img width="451" height="801" alt="image" src="https://github.com/user-attachments/assets/1a04b3f7-c20f-43e6-a751-612a8ab8f30d" />
 
 > Our second rough paper prototype. This prototype was deployed within small groups of 2-3 people to see how they work react.
+
+
+### Mid-Fi Prototype Findings
+In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
+- Participants generally communicated with one another to find out which rows are linked to certain instruments, and after that was understood, attempted to "remix" their own music.
+- The sound feedback with touch interaction was generally understandable, and created a "surprise" moment for the group to experience.
+
+- However, the physical design did not account for people hugging/ touch the device with only one finger instead of a hand. This led to "hogging" the machine.
+- The location of certain panels also dissuaded certain individual from experimenting, making it harder for them to create their own music.
+- Concerns were raised about additional strangers jumping in may "ruin" the music. May need to test that finding.
 
 
 ## Design Implications:
