@@ -72,7 +72,8 @@ From our initial findings, we were able to note an initial set of experience req
 
 For the Ball TM
 - It was deemed very novel and intriguing!
-- A lot of concerns about privacy (who controls the video), size of ball (needs to bigger so it does not fall in the cracks) and ____
+- A lot of concerns about privacy (who controls the video), size of ball (needs to bigger so it does not fall in the cracks) and the motivation of why they should throw the ball in the first place?
+- If you can't see the response of the other person, since the camera + screen in on the ball, why bother throwing it?
 
 For the music table
 - People preferred the round table, make it more novel compared to rectangular.
@@ -104,7 +105,7 @@ Alongside prototyping, the Designed Experiences for Collocated Interaction frame
 
 The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was not used in the prototype
 
-<img width="1056" height="735" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
+<img width="1300" height="735" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
 
 
 ## Mid-Fi Prototype
