@@ -1,8 +1,8 @@
 ## Our Domain
 Our domain is enhancing the experience of people within large scale music festivals to connect and interact with one another.
 
-## User Research (Probe/Interviews/Survey/Netography)
-- In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location.
+## User Research (Probe/Interviews/Survey)
+- In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location. The surveys and probes were conducted by Jasmine.
 
 ### Interviews
 
@@ -17,84 +17,24 @@ Our domain is enhancing the experience of people within large scale music festiv
 | P7 | 22, student & laser hair removalist | Blues, soft rock, country | ~3 festivals, most recent Blues Fest |
 | P8 | 24, registered nurse | Pop, indie | ~10 festivals, most recent Laneway |
 
-#### Losing and re-finding friends is the #1 recurring pain point
+From the thematic analysis done by Ella, there seem to be 12 main themes within our research. This can seen in our table below.
 
-Every single participant described being separated from their group at some point, and most treated it as an expected, unavoidable part of the festival experience rather than something they "solve" well.
+| Themes | Represented in Participants | Definition |
+|---|---|---|
+|Landmark Coordination|P1, P2, P3, P5, P6, P8|Groups agree to meet at a fixed, easy-to-spot place (like a tree, bar, or stage) if they get separated.|
+|Loose Group Coupling|P1, P2, P5, P6, P7|Friend groups split up to see different artists, then meet back up later.|
+|Network and Phone Unreliability|P1, P2, P4, P5, P6, P7, P8|Phones often lose signal at festivals, so calls and texts don't work when you need them most.|
+|Physical Coordination Tactics|P1, P2, P4, P5, P7|People use physical tricks, like shoulder rides, totems, or human chains, to find or signal friends in the crowd.|
+|Ephemeral Stranger Connection|P1, P2, P3, P6, P8|Short, easy interactions with strangers (dancing, a compliment) that are fun in the moment but rarely continue after.|
+|Personal Space & Approach Comfort|P2, P3, P4, P5, P8|People have mixed feelings about strangers approaching them, some like it, some don't, depending on how it happens.|
+|Stranger interaction|P5, P7, P8|People like the idea of a fun, low-pressure way to start talking to strangers, especially if they're shy.|
+|Shared atmosphere|P1, P3, P4, P6|The vibe of the crowd, lights, and music together matters just as much as talking to people.|
+|Interactive Installation Precedent|P6|Some people have already tried fun physical installations at festivals and loved them.|
+|Downtime / Between-Set Activity|P5, P8|People want something quick to do in the short gaps between artists.|
+|Crowd Positioning & Findability|P3, P4, P6|Where you stand (front, back, sides) is a trade-off between a better view and being easy to find.|
+|Safety & Physical Discomfort|P1, P3, P4, P7, P8|Worries about crowd crush, dehydration, long waits, and wanting somewhere safe to rest.|
 
-> "It's really hard trying to get through the whole crowd to find them… I had to go to random groups and pretend I was in that group to join their train so I can get to the middle area." (P2)
 
-> "Having to find my friends who can't find their way around." (P5, on the most frustrating part of a festival)
-
-> "I actually lost them in the bushes. Unfortunately I didn't get to see as much music as I wanted because I was trying to figure out where they'd disappeared to." (P7)
-
-#### Phone/network reliability fails almost universally
-
-Nearly every participant reported patchy or non-existent signal at festivals, undermining calling/texting as a reliable way to reconnect.
-
-> "It's a Ticketmaster kind of situation… no, I've never had a problem with tickets, but service? often there's no signal, actually. Calling, texting just doesn't work." (P4)
-
-> "It happens all the time. There are thousands of people all trying to use their phones at the same time." (P7 / P1 / P6, recurring across multiple interviews)
-
-The one exception was P8, who said she'd never had connection issues, attributing it to being in the city with generally good coverage.
-
-#### Landmark / meet-up-point strategies are the default workaround
-
-In the absence of reliable connectivity, nearly all participants rely on pre-agreed physical landmarks, timed meet-ups, or "buddy anchoring" (never leaving without at least one other person).
-
-- Physical landmarks: "a big tree," "a merch stand," "that orange tent," a specific bar (P1, P2, P8)
-- Totems/doof sticks to spot each other in a crowd, e.g. a "furry bean" totem (P5)
-- Shoulder rides / "human periscopes" to be seen above the crowd (P1, P2, P3)
-- Never splitting from your whole group: always keeping at least a pair together (P6, P5)
-- Agreeing on a fallback plan up front in case phones/reception fail (P5, P8: "we always come up with a safe plan, just meet at this point after the set")
-
-#### Front-row positioning: a strong motivator and a safety trade-off
-
-For rock/metal and pop fans especially, getting close to the stage was described as the main goal of the day, worth queuing hours for, but it comes with real safety concerns.
-
-> "My priority is being at the front, not crowd surfing… the front row is the place to be. When you're at the front front, you know you're safe. But if you're at the second row, you're not safe." (P4)
-
-> "I don't like standing at the pit; I think that's a bit scary, there's just lots of people around and I can't get out that easily." (P3, on why she prefers the balcony)
-
-Shorter participants (P3, P4) specifically noted visibility and physical safety (being knocked down, crowd surfers falling on them) as barriers to enjoying the front/pit area.
-
-#### Stranger interactions: passive openness, not active seeking
-
-Most participants are open to organic interaction but rarely initiate it themselves, and several explicitly said they're there for the music, not to socialise with strangers.
-
-> "I'm not really interested in making friends at a concert." (P3)
-
-> "It'll be a little weird to go into another person's group; normally I don't think I would go to a stranger myself." (P2)
-
-> "A compliment's a good word for it, like, 'oh I like this about their outfit'… or bonding over a shared experience." (P6)
-
-> "Something that's almost like an icebreaker would definitely make me come out of my comfort zone." (P8, responding to a prototype/tool concept)
-
-Where connection does happen, it's almost always via a shared-interest trigger (the artist, the outfit, a comment about the performance) rather than a cold approach, and it's more common when travelling in a smaller group (P6's Belgium stories) than a large tight-knit one.
-
-#### Waiting and logistics are the everyday frustrations
-
-- Long queues for entry, drinks, and food; food/drinks described as expensive almost everywhere (P1, P3, P4, P6)
-- Leaving the crowd to use the bathroom means losing your spot (P4: "if you go and pee, you can't come back and get your spot back")
-- Overselling of venues / venue changes disrupting familiar routines and increasing foot-traffic time between stages (P8's Laneway/Southport Sharks experience)
-- Weather and transport disruption compounding a bad day: storms cutting a set short (P4), traffic/limited buses after (P8), mud (P7/P8)
-
-#### Pre/post-festival rituals are fairly consistent
-
-- **Before:** pre-drinks or dinner at someone's house, getting ready/outfits, checking the lineup/setlist together and building a stage-by-stage plan (P1, P2, P4, P6)
-- Coordinating arrival time and transport (Uber/carpool/public transport) is treated as a deliberate planning step, not an afterthought (P1, P3, P8)
-- **After:** many just go home (tired, late finish); some go to afters at someone's house; a common ritual is replaying/debriefing the night's favourite song (P3, P6)
-
-#### Appetite for interactive / collaborative experiences
-
-Several participants had already had, and enjoyed, some form of interactive installation, useful validation for the brief's direction.
-
-> "We braided each other's hair and made flower crowns; it was very hands-on and social… instead of just looking at something, we were actually part of creating it." (P7)
-
-> "Everyone had eye masks on, shoes off, and just danced to feel the music; then you got to compare how differently everyone interpreted it. It was funny." (P6, on Belgium's "dust dome")
-
-> "I think that would be really fun: it's interactive and gives people something to do together rather than just standing around." (P7, responding to the shared musical-table concept)
-
-P2 independently suggested "different stations, resting points… more checkpoints" as an improvement: a concept that aligns well with a wayfinding/reconnection tool.
 
 ## Experience Requirements
 - Needs to be able to communicate between co-located "familiar" strangers
