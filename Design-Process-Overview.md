@@ -103,9 +103,9 @@ Sean and Jasmine created the diagrams while Lily and Ella sourced the testing.
 ## Framework
 Alongside prototyping, the Designed Experiences for Collocated Interaction framework was used to help identify potential avenues that we did not consider before. This framework was specifically chosen because our intended enhancement is collocated and synchronous, in which this framework targets.
 
-The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was not used in the prototype
+The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was currently not used in the prototype. This analysis was done by Sean.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
 
 
 ## Mid-Fi Prototype
