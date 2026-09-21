@@ -6,8 +6,8 @@ Our domain is enhancing the experience of people within large scale music festiv
 
 ### Interviews Demographic
 
-| Participant | Profile | Music / festival taste | Festival experience | Conducted by
-|---|---|---|---|
+| Participant | Profile | Music / festival taste | Festival experience | Conducted by|
+|---|---|---|---| ---|
 | P1 | 22, student & casual bartender | EDM, house, techno, UK rap/drill | 10–15 festivals, most recent Mar | Ella |
 | P2 | 21, student & data science researcher | R&B, hip hop, pop, hardstyle | ~4 festivals, most recent Mar (Dual Damage) | Jasmine |
 | P3 | 23, systems administrator | Indie, pop, jazz, R&B | Mostly small venues/concerts, not large festivals | Sean |
@@ -50,7 +50,8 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 
 ## Brainstorming
 - From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas separately within 5 minutes and then focusing on which ideas we think could work. This initial brainstorming sessions generated two main ideas that we wanted to highlight.
-<img width="500" height="700" alt="Brainstorming papers" src="https://github.com/user-attachments/assets/8273ce90-f0c5-462f-9b56-e3670a3ef321" />
+<img width="1056" height="700" alt="Brainstorming papers" src="https://github.com/user-attachments/assets/8273ce90-f0c5-462f-9b56-e3670a3ef321" />
+
 > Some of the brainstorming papers that would later be merged to form our two ideas.
 
 
@@ -58,8 +59,8 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 - Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within _____. The diagrams and testing was created/conducted by Sean and Ella.
 
 <img width="500" height="700" alt="Lofi2" src="https://github.com/user-attachments/assets/d90ecc44-28ee-4e2c-af1d-5da69ee738be" />
-<img width="500" height="700" alt="LoFi3" src="https://github.com/user-attachments/assets/b1d6c64a-078a-41ad-8b36-b80eed7389be" />
-> Photos from our initial user testing. For the two solutions, the ball idea had an additional look and feel prototype while the musical table only had initial diagrams
+
+> Photo from our initial user testing. For the two solutions, the ball idea had an additional look and feel prototype while the musical table only had initial diagrams
 
 ### Lo-Fi Prototype findings
 - 
@@ -70,7 +71,8 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 < An example diagram explaining what DaDome does.
 
 <img width="654" height="515" alt="Musical Photoboard" src="https://github.com/user-attachments/assets/a663e5e6-7446-41a0-b5d8-57442512806c" />
-< An alternative idea that was thought to also test. It was supposed to be tested in the previous round of Lo-Fi's but was accidentally left out.
+
+> An alternative idea that was thought to also test. It was supposed to be tested in the previous round of Lo-Fi's but was accidentally left out.
 
 ### Lo-Fi Prototype Round 2 findings
 - 
@@ -86,10 +88,12 @@ Using the Designed Experiences for Collocated Interaction framework, we identifi
 
 The second paper prototype was used to test the role, look and feel and a tiny bit of implementation of the prototype.
 <img width="900" height="700" alt="Paper1" src="https://github.com/user-attachments/assets/cdff0631-6509-473d-895a-792cc11314c3" />
+
 > Our first rough paper prototype. From this, we learnt that the dome should be a slightly bigger size and started to think about how touch detection would transfer.
 
 
 <img width="1359" height="759" alt="Testing Photo" src="https://github.com/user-attachments/assets/e572902f-b674-4b8b-b732-42ad80e9410b" />
+
 > Our second rough paper prototype. This prototype was deployed within small groups of 2-3 people to see how they work react.
 
 
