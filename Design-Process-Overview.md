@@ -86,7 +86,7 @@ Based on these findings, we want to combine the novel nature of the Ball, alongs
 Sean and Jasmine created the diagrams while Lily and Ella sourced the testing.
 
 <img width="1056" height="735" alt="DaDomePicture" src="https://github.com/user-attachments/assets/e0f9acac-723a-42b7-855f-40757f6ee0fd" />
-< An example diagram explaining what DaDome does.
+> An example diagram explaining what DaDome does.
 
 <img width="654" height="515" alt="Musical Photoboard" src="https://github.com/user-attachments/assets/a663e5e6-7446-41a0-b5d8-57442512806c" />
 
@@ -104,7 +104,7 @@ Alongside prototyping, the Designed Experiences for Collocated Interaction frame
 
 The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was not used in the prototype
 
-<img width="1712" height="500" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
+<img width="1056" height="735" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
 
 
 ## Mid-Fi Prototype
