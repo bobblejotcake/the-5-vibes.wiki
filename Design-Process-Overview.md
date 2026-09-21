@@ -4,7 +4,7 @@ Our domain is enhancing the experience of people within large scale music festiv
 ## User Research (Probe/Interviews/Survey)
 - In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location. The surveys and probes were conducted by Jasmine.
 
-### Interviews
+### Interviews Demographic
 
 | Participant | Profile | Music / festival taste | Festival experience |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Our domain is enhancing the experience of people within large scale music festiv
 | P7 | 22, student & laser hair removalist | Blues, soft rock, country | ~3 festivals, most recent Blues Fest |
 | P8 | 24, registered nurse | Pop, indie | ~10 festivals, most recent Laneway |
 
+### Thematic Analysis
 From the thematic analysis done by Ella, there seem to be 12 main themes within our research. This can seen in our table below.
 
 | Themes | Represented in Participants | Definition |
@@ -35,7 +36,6 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 |Safety & Physical Discomfort|P1, P3, P4, P7, P8|Worries about crowd crush, dehydration, long waits, and wanting somewhere safe to rest.|
 
 
-
 ## Experience Requirements
 - Needs to be able to communicate between co-located "familiar" strangers
 - Needs to have a low barrier to entry
@@ -52,6 +52,7 @@ From the thematic analysis done by Ella, there seem to be 12 main themes within 
 
 ## Brainstorming
 - From user research, we did a brainstorming activity to quickly identify potential solutions. This was done by generating 5 ideas separately within 5 minutes and then focusing on which ideas we think could work. This initial brainstorming sessions generated two main ideas that we wanted to highlight.
+
 
 ## Lo-Fi Prototype Round 1
 - Our first round of lofi involved checking our initial social mobile concepts of the Ball TM and the Musical Table. We wanted to see if the purpose of the designs would help within a 
