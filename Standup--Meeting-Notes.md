@@ -1,7 +1,7 @@
+Questions to ask.
 - What is the current state of the project?
 - What are the current outcomes that we're aiming to achieve?
 - What are we aiming for next steps?
-
 
 ## Week 5 
 ### Current State:
@@ -37,33 +37,51 @@ Feedback for the music table:
 - Concerns of "messing" up music, especially when familiar strangers join in.
 
 ### Outcomes:
-This round of lo-fi testing we were aimed to see if stakeholders would find our idea interesting and to point out any notable concerns. This was undeniably a success.
+This round of lo-fi testing we were aimed to see if stakeholders would find our idea interesting and to point out any notable concerns.
 
 ### Next Steps:
-From these findings, we should aim to further discuss which of the two ideas we wanted to further. 
+- Isolate which one of the two ideas presented we want to continue.
+- From that idea, start to create a paper prototype to test group interactions.
 
 
 ## WK7
 ### Current State:
-As a team, we decided that merging both ideas was the best in terms of practicality and novelty. The Ball seemed interesting, but we did not feel confident to 
-
-Thus, we merged both ideas into DaDome, a dome-shaped music table, intended to ____.
+As a team, we decided that merging both ideas was the best in terms of practicality and novelty. The Ball seemed interesting, but we did not feel confident to build a device that to withstand being tossed and kicked around. The musical table lacked a certain novelty as other musical interactable tables have been created in the past. For example, the reactable.
+Thus, we merged both ideas into DaDome, a dome-shaped music table, intended to help familiar strangers connect in the "dead" spaces in music festivals.
+A quick paper prototype was constructed to showcase the approximate size of the dome, and sparked question on how the dome would be constructed.
 
 ### Outcomes:
+- We need to clarify how our new ideas would work within a group of individuals.
+- We also need to figure out the logistics of making an "acrylic" dome, and how to build it within the time frame given.
 
 ### Next Steps:
-
+- The plan is to create a more accurate dome with paper prototyping, and then test that via Wizard of Oz in small groups.
+- This is to see how people would socially interact with the device, alongside the on boarding experience of the solution.
 
 ## WK8
 ### Current State:
-Recreated the mid-fi prototype and tested it with a small group.
+An improved 1:1 scale of the paper prototype was constructed and we managed to get some group testing on said prototype. 
+The main findings suggest that the users were intrigued by the "mystery" of the Da Dome which allowed them to communicate to one another. However, due to the simplicity of the music making, once users found out what each item was, there was little reason to communicate.
+Thus, need to ensure that there is enough tools for users to experiment after they realise what music plays where.
 
 ### Outcomes:
-- 
+- We're aiming to identify potential flaws within our design, particularly within the social collaboration aspect.
+- We're aiming to see if this is the final design that we want to take part in.
 
 ### Next Steps:
+- Need to derive more concrete findings alongside starting to build sections of the Da Dome to test feasibility and identify what needs to be simulated.
 
 ## WK9
 ### Current State:
+From our mid-fi testing, we're now aiming to adapt our solution and start building our final rendition of our suggested enhancement.
+
+The team has been split into two main divisions to help with building our final project:
+Lachie and Jasmine - Building da dome structure. (Acrylic panels, framing etc)
+Sean, Lily and Ella - Internal electronics, code to play the music, etc
+
 ### Outcomes:
+- Aiming to have the main components identified by the end of the week so we can start purchasing parts.
+- The full project should be built by WK11 Tuesday so we can do some live testing at a nearby park.
+
 ### Next Steps:
+Building a small section of the dome to test that it works before we full on-scale it.
