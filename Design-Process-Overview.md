@@ -8,7 +8,7 @@ Our domain is enhancing the experience of people within large scale music festiv
 
 | Participant | Profile | Music / festival taste | Festival experience |
 |---|---|---|---|
-| P1 (Ella) | 22, student & casual bartender | EDM, house, techno, UK rap/drill | 10–15 festivals, most recent Mar |
+| P1 | 22, student & casual bartender | EDM, house, techno, UK rap/drill | 10–15 festivals, most recent Mar |
 | P2 | 21, student & data science researcher | R&B, hip hop, pop, hardstyle | ~4 festivals, most recent Mar (Dual Damage) |
 | P3 | 23, systems administrator | Indie, pop, jazz, R&B | Mostly small venues/concerts, not large festivals |
 | P4 | 23, software engineer | Hard rock, metal | ~2/yr, most recent Good Things (metal fest) |
