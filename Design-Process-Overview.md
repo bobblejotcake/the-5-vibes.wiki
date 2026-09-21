@@ -105,7 +105,7 @@ Alongside prototyping, the Designed Experiences for Collocated Interaction frame
 
 The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was not used in the prototype
 
-<img width="1000" height="735" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/cf0e392b-d45d-47db-a275-a9b62ca9b4f0" />
 
 
 ## Mid-Fi Prototype
