@@ -4,7 +4,6 @@ Our domain is enhancing the experience of people within large scale music festiv
 ## User Research (Probe/Interviews/Survey/Netography)
 - In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location.
 
-
 ### Interviews
 
 | Participant | Profile | Music / festival taste | Festival experience |
