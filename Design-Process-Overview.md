@@ -14,7 +14,7 @@ Our domain is enhancing the experience of familiar strangers within large scale 
 | P4 | 23, software engineer | Hard rock, metal | ~2/yr, most recent Good Things (metal fest) | Lily |
 | P5 | 21, student | Techno, EDM, electropop | ~6 festivals, most recent BTV | Sean |
 | P6 | 22, student, part-time retail | House, EDM, techno, pop | 5–6 festivals, most recent Belgium | Ella |
-| P7 | 22, student & laser hair removalist | Blues, soft rock, country | ~3 festivals, most recent Blues Fest | Lachie |
+| P7 | 22, student & laser hair removalist | Blues, soft rock, country | ~3 festivals, most recent Blues Fest | Lily |
 | P8 | 24, registered nurse | Pop, indie | ~10 festivals, most recent Laneway | Jasmine |
 
 ### Thematic Analysis
