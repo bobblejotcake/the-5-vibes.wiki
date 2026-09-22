@@ -133,6 +133,21 @@ In general, our participants seem to enjoy the fun of exploring the prototype us
 
 
 ## Design Implications:
-- 
-- 
+From all our testing, Ella has created a design implication table
+
+| Feature | What it is| Design Rationale | Supporting evidence| Interview Participants| Related Theme |
+|---|---|---|---|---|---|
+|Dome-shaped physical structure|A freestanding, visually distinctive dome (cardboard in the current prototype), tall and wide enough to be seen and gathered around from any side, placed within the festival grounds.|Almost every participant's default strategy for reuniting with a separated group was to nominate a fixed, memorable physical object ('a landmark') to return to a tree, a bar, a pole, a tent  because phones routinely fail. Da Dome is built to function as a large, unusual, easy to describe structure that a group can nominate as 'meet at the dome' without needing signal to do so.|"""we’ll say, okay, like, we’ll meet at said landmark... a big a big tree or like a certain type of bar or a merch stand"" (P1)
+ ""we were just sitting at the bench... it was under a tree actually... they would also... look for the tree"" (P2)
+ ""we always come up with like a safe plan being like, if anyone's phone runs out of battery or the reception's really bad, just meet at this point"" (P8)
+ ""I guess like having different stations, resting points... so we can find each other... more like checkpoints"" (P2)"|P1, P2, P3, P8|Landmark Coordination; Network and Phone Unreliability|
+|Fully physical, non-phone-dependent interaction|The dome is a self-contained hardware object (ESP32, NeoPixels, sensors) - no app, login, or network connection is required to use or find it.|Phone and network failure was one of the most consistent complaints across the sample, participants described calls, texts, and location sharing failing 'all the time' in dense crowds, sometimes forcing improvised workarounds (walkie talkies, totems, human chains). Any coordination or connection feature that depends on a live connection inherits this failure mode. By being a physical object, Da Dome works identically whether or not anyone's phone has signal.|---|---|---|
+|Multiple instrument 'tracks' (drums, keys, guitar, bass)|The dome's surface is divided into several distinct tactile tracks, each mapped to a different instrument, so a full 'song' only comes together when different people contribute different parts at once.|Festival groups are not monolithic as participants described repeatedly splitting into shifting sub groups by stage or artist preference, then reconverging. A single instrument or single user object would only mirror the solo/pair pattern, a multi-track instrument mirrors the actual social structure observed, a loose cluster of people, each doing their own thing, whose individual contributions only become a shared 'song' when they're near each other.|---|---|---|
+|One hand is enough to activate a track|Only one participant needs to place a hand on a track for that instrument to sound, there is no minimum group size and no requirement to speak to anyone to take part.|---|---|---|---|
+|Feedback scales with number of hands (brighter lights, louder mix, alternate notes)|Each additional hand on a track makes the lights on that track brighter and the instrument louder in the mix, and can trigger alternate notes  so the dome visibly and audibly 'grows' as more people join in|---|---|---|---|
+|Playful, game-like framing (dome you physically dance/interact around)|The dome is approached and played rather than 'used',  it is closer to a piece of playground equipment or a sensory installation than a utility device.|---|---|---|---|
+|Short, drop-in/drop-out interaction (no fixed session length)|There's no start/end sequence to complete meaning a person can put a hand on the dome for a few seconds or a few minutes and leave at any point with no penalty or unfinished task.|---|---|---|---|
+
+
+
 
