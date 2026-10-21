@@ -85,3 +85,40 @@ Sean, Lily and Ella - Internal electronics, code to play the music, etc
 
 ### Next Steps:
 Building a small section of the dome to test that it works before we full on-scale it.
+
+## Mid Sem Break
+### Current State:
+Electronics and matrix are currently under construction. The matrix is currently having issues.
+
+### Outcomes:
+
+
+### Next Steps:
+
+
+## WK10
+### Current State:
+
+
+### Outcomes:
+
+
+### Next Steps:
+
+
+## WK11
+### Current State:
+Tested in a proxy situation
+
+### Outcomes:
+- Trying
+
+### Next Steps:
+
+
+## WK12
+### Current State:
+The project is basically complete! Music has been
+
+### Outcomes:
+- Attempting 
