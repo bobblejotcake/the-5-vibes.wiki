@@ -88,7 +88,7 @@ Building a small section of the dome to test that it works before we full on-sca
 
 ## Mid Sem Break
 ### Current State:
-Electronics and matrix are currently under construction. The matrix is currently having issues.
+Electronics and matrix are currently under construction. The matrix is currently having issues with ghosting. 
 
 ### Outcomes:
 
@@ -98,7 +98,7 @@ Electronics and matrix are currently under construction. The matrix is currently
 
 ## WK10
 ### Current State:
-
+Testing all the buttons + wires. Finishing wiring the matrix. Attempting to hot glue the dome together but it isn't working. Acrylic glue was used instead but more needs to accquired. Thus tape was used to temporarily make the shape.
 
 ### Outcomes:
 
@@ -108,17 +108,17 @@ Electronics and matrix are currently under construction. The matrix is currently
 
 ## WK11
 ### Current State:
-Tested in a proxy situation
+Within the current iteration of the prototype, we tested it within a proxy situation where competing background music was playing alongside the Da Dome.
 
 ### Outcomes:
-- Trying
+- Our proxy testing highlighted potential setup and pack down constraints alongside noise level differences.
 
 ### Next Steps:
 
 
 ## WK12
 ### Current State:
-The project is basically complete! Music has been
+The project is basically complete! Music has been updated with more tracks while the new constructed dome is now fully stuck together with acrylic glue.
 
 ### Outcomes:
-- Attempting 
+- 
