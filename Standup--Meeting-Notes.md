@@ -88,11 +88,11 @@ Building a small section of the dome to test that it works before we full on-sca
 ## Mid Sem Break
 ### Current State:
 Over the break, the two mini-teams started to make progress on their section.
-Lachie and Jasmine -> All acrylic has been cut out. They started to hot glue individual hemisphere together while using 3D modeled clips to hold them in place.
-Sean and Ella -> They received their order of additional electronics and has tested all recycled electronics from the old project to ensure that they work. Ella finished the LED code and Sean tested the button matrix schematic on a breadboard to see if it would work alongside the music software at the scale needed. In this version, the code simply turns on and off certain music tracks but future iterations.
+- Lachie and Jasmine -> All acrylic has been cut out. They started to hot glue individual hemisphere together while using 3D modeled clips to hold them in place.
+- Sean and Ella -> They received their order of additional electronics and has tested all recycled electronics from the old project to ensure that they work. Ella finished the LED code and Sean tested the button matrix schematic on a breadboard to see if it would work alongside the music software at the scale needed. In this version, the code simply turns on and off certain music tracks but future iterations.
 
 ### Outcomes:
-
+The both teams are currently on track to be ready to test by WK11.
 
 ### Next Steps:
 The hope is to merged the electrical and physical elements by WK10 Friday.
@@ -100,9 +100,9 @@ The hope is to merged the electrical and physical elements by WK10 Friday.
 
 ## WK10
 ### Current State:
-Sean, Lily and Ella - Trying to rewire buttons to be more consistent for easier bugfixing. Sean finishing wiring and soldering the matrix. Sean also merged the matrix code and Ella's LED lighting code. Sean also added additional functionality so that the lights could be dimmed but introduced a new LED lighting bug that needs to be fixed later.
-Lily - created the initial poster and brochure design
-Jasmine and Lachlan - Attempting to hot glue the dome together but it isn't working. Acrylic glue was used instead but more needs to acquired as there was not enough to secure Da Dome. Thus, tape was used to temporarily make the acrylic into the dome shape for testing next week.
+- Sean, Lily and Ella - Trying to rewire buttons to be more consistent for easier bugfixing. Sean finishing wiring and soldering the matrix. Sean also merged the matrix code and Ella's LED lighting code. Sean also added additional functionality so that the lights could be dimmed but introduced a new LED lighting bug that needs to be fixed later.
+- Lily - created the initial poster and brochure design
+- Jasmine and Lachlan - Attempting to hot glue the dome together but it isn't working. Acrylic glue was used instead but more needs to acquired as there was not enough to secure Da Dome. Thus, tape was used to temporarily make the acrylic into the dome shape for testing next week.
 
 In spite of this, Sean managed to test a hemisphere of the Dome to ensure that it works.
 
