@@ -119,7 +119,7 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 
 <img width="451" height="801" alt="image" src="https://github.com/user-attachments/assets/1a04b3f7-c20f-43e6-a751-612a8ab8f30d" />
 
-> Our second rough paper prototype. This prototype was deployed within small groups of 2-3 people to see how they work react. The sizing of the cardboard by design by Lachlan as his sketches can be seen at [Dome Design Sketches]. Everyone on the team helped to build the prototype.
+> Our second rough paper prototype. This prototype was deployed within small groups of 2-3 people to see how they work react. The sizing of the cardboard by design by Lachlan as his sketches can be seen at [Dome Design Sketches](Building the Final/Dimension Notes "Dimension Sketches"). Everyone on the team helped to build the prototype.
 
 
 ### Mid-Fi Prototype Findings
