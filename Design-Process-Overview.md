@@ -123,21 +123,28 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 
 
 ### Mid-Fi Prototype Findings
-In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
-- Participants generally communicated with one another to find out which rows are linked to certain instruments, and after that was understood, attempted to "remix" their own music.
-- The sound feedback with touch interaction was generally understandable, and created a "surprise" moment for the group to experience.
-
-- However, the physical design did not account for people hugging/ touch the device with only one finger instead of a hand. This led to "hogging" the machine.
-- The location of certain panels also dissuaded certain individual from experimenting, making it harder for them to create their own music.
+- The physical design did not account for people hugging/ touch the device with only one finger instead of a hand. This led to "hogging" the machine.
+- The location and angle of certain panels also dissuaded certain individual from experimenting due to discomfort of hand placement, making it harder for them to create their own music.
 - Concerns were raised about additional strangers jumping in may "ruin" the music. May need to test that finding.
 
 ## Hi-Fi Prototype
 - For our high fidelity prototype Lachlan converted his sketches into SVGs which were laser cut out of acrylic to ensure accuracy along with 3D printing brackets to hold the pieces at the right angle to be glued. Once cut Jasmine used an acrylic cement along with the printed brackets to bond the pieces together. 
 <img width="5712" height="3213" alt="acrylic glue" src="https://github.com/user-attachments/assets/ac7130d0-51fd-48c4-9a22-8eaad116460b" />
+<img width="5712" height="3213" alt="glue 2" src="https://github.com/user-attachments/assets/0318bfe3-4713-480b-9c6b-1b4b790d6267" />
 
-- Sean used FL Studio to split a song into different segments and created a 4x8 button matrix 
+- Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons . 
+<img width="4624" height="3472" alt="DaDome" src="https://github.com/user-attachments/assets/d00f1e40-22f4-4563-846c-d1b6782b8f8b" />
 
-- Ella planned out LEDs and code
+- Ella put together the LEDs in parallel to light up around which buttons are pressed to give the user visual feedback along with the audio. 
+
+### Hi-Fi Prototype Testing
+To mimic our domain of a music festival we set up DaDome in Ella's backyard with loud, festival like music playing from inside the house. This would help us test not only how users interact with the prototype within the domain but how well DaDome would actually fit.
+
+
+### Hi-Fi Prototype Findings
+In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
+- Participants generally communicated with one another to find out which rows are linked to certain instruments, and after that was understood, attempted to "remix" their own music.
+- The sound feedback with touch interaction was generally understandable, and created a "surprise" moment for the group to experience.
 
 ## Design Implications:
 From all our testing, Ella has created a design implication table. An abridged version is shown here but a full version can be viewed in the excel documentation viewable [here](https://github.com/bobblejotcake/the-5-vibes/blob/571f77870b87e6381f49f2f985eb871f5b831dae/Data%20Collection/Da%20Dome%20-%20Features%20Justification%20-%20Sheet1.pdf). 
