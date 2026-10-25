@@ -146,6 +146,7 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 ### Hi-Fi Prototype Testing
 To mimic our domain of a music festival we set up DaDome in Ella's backyard with loud, festival like music playing from inside the house. This would help us test not only how users interact with the prototype within the domain but how well DaDome would actually fit.
 
+<img width="427" height="289" alt="LastTestingSession" src="https://github.com/user-attachments/assets/3dcde4c4-d910-435a-a1d8-76d136d31c8c" />
 
 ### Hi-Fi Prototype Findings
 In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
