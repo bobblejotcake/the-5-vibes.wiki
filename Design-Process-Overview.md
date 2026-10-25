@@ -130,12 +130,16 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 ## Hi-Fi Prototype
 - For our high fidelity prototype Lachlan converted his sketches into SVGs which were laser cut out of acrylic to ensure accuracy along with 3D printing brackets to hold the pieces at the right angle to be glued. Once cut Jasmine used an acrylic cement along with the printed brackets to bond the pieces together. 
 <img width="801" height="451" alt="acrylic glue" src="https://github.com/user-attachments/assets/ac7130d0-51fd-48c4-9a22-8eaad116460b" />
+
 > Jasmine gluing 2 pieces in a layer together.
+
 <img width="801" height="451" alt="glue 2" src="https://github.com/user-attachments/assets/0318bfe3-4713-480b-9c6b-1b4b790d6267" />
+
 > Jasmine gluing layers together using 20 degree side brackets
 
-- Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons . 
-<img width="451" height="801" alt="DaDome" src="https://github.com/user-attachments/assets/d00f1e40-22f4-4563-846c-d1b6782b8f8b" />
+- Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons.
+
+<img width="451" height="451" alt="DaDome" src="https://github.com/user-attachments/assets/d00f1e40-22f4-4563-846c-d1b6782b8f8b" />
 
 - Ella put together the LEDs in parallel to light up around which buttons are pressed to give the user visual feedback along with the audio. 
 
