@@ -158,7 +158,7 @@ To mimic our domain of a music festival we set up DaDome in Ella's backyard with
 
 > Testing session at Ella's house with Ella's housemate. Even with music playing to replicate a festival the sound from the dome was very clear and made for an enjoyable experience.
 
-<img width="3024" height="1000" alt="SetupPhotoProxy" src="https://github.com/user-attachments/assets/969803e0-eb8b-47fe-a40f-f76b049ea902" />
+<img width="3024" height="800" alt="SetupPhotoProxy" src="https://github.com/user-attachments/assets/969803e0-eb8b-47fe-a40f-f76b049ea902" />
 
 > Sean, Ella, Lachlan and Lily at the Hi-Fi setting up the user testing. It was as this point we realised the LED lights may need to be cut in order to setup quickly during the tradeshow.
 
