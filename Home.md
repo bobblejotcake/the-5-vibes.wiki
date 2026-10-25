@@ -1,1 +1,2 @@
-Welcome to the the-5-vibes wiki!
+"Do not see the world for what it is. See it for what it could be."
+- Jeff Kaplan
