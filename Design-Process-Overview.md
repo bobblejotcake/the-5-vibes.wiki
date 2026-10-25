@@ -101,7 +101,7 @@ Sean and Jasmine created the diagrams while Lily and Ella sourced the testing.
 - Did not motivate the experts to use it, needed another factor to make it appealing.
 
 ## Framework
-Alongside prototyping, the Designed Experiences for Collocated Interaction framework was used to help identify potential avenues that we did not consider before. This framework was specifically chosen because our intended enhancement is collocated and synchronous, in which this framework targets.
+Alongside prototyping, the Designed Experiences for Collocated Interaction framework was used to help identify potential avenues that we did not consider before. This framework was specifically chosen because our intended enhancement is collocated and synchronous, in which this framework targets. A more clear image can be found [here](https://github.com/bobblejotcake/the-5-vibes/blob/da3a0ea223341e5ea560c0cf33757e36eab6426a/Data%20Collection/Framework/DaDomeFramework.png).
 
 The main element that we did not consider yet is proximity. Does putting your hands close on the dome change the music in a certain way? In the current iteration, the proximity of people did not matter, just the amount of hands within the same row on the dome. However, proximity could be used to add in additional complexity, but was currently not used in the prototype. This analysis was done by Sean.
 
