@@ -139,19 +139,25 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 
 - Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons.
 
-<img width="451" height="451" alt="DaDome" src="https://github.com/user-attachments/assets/d00f1e40-22f4-4563-846c-d1b6782b8f8b" />
+_img of buttons setup_
 
 - Ella put together the LEDs in parallel to light up around which buttons are pressed to give the user visual feedback along with the audio. 
+
+_img of lights working_
 
 ### Hi-Fi Prototype Testing
 To mimic our domain of a music festival we set up DaDome in Ella's backyard with loud, festival like music playing from inside the house. This would help us test not only how users interact with the prototype within the domain but how well DaDome would actually fit.
 
 <img width="834" height="578" alt="LastTestingSession" src="https://github.com/user-attachments/assets/3dcde4c4-d910-435a-a1d8-76d136d31c8c" />
 
+> Testing session at Ella's house
+
 ### Hi-Fi Prototype Findings
 In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
 - Participants generally communicated with one another to find out which rows are linked to certain instruments, and after that was understood, attempted to "remix" their own music.
 - The sound feedback with touch interaction was generally understandable, and created a "surprise" moment for the group to experience.
+- The dome flexed quite a bit under pressure but didn't break which was good to know that it was durable but in a more completed version it would have more support as well as being fully connected rather than just 2 halves.
+- With the speaker inside the dome it helped spread the music outward more evenly rather than just playing in the direction the speaker was facing. 
 
 ## Design Implications:
 From all our testing, Ella has created a design implication table. An abridged version is shown here but a full version can be viewed in the excel documentation viewable [here](https://github.com/bobblejotcake/the-5-vibes/blob/571f77870b87e6381f49f2f985eb871f5b831dae/Data%20Collection/Da%20Dome%20-%20Features%20Justification%20-%20Sheet1.pdf). 
