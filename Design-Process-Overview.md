@@ -131,6 +131,13 @@ In general, our participants seem to enjoy the fun of exploring the prototype us
 - The location of certain panels also dissuaded certain individual from experimenting, making it harder for them to create their own music.
 - Concerns were raised about additional strangers jumping in may "ruin" the music. May need to test that finding.
 
+## Hi-Fi Prototype
+- For our high fidelity prototype Lachlan converted his sketches into SVGs which were laser cut out of acrylic to ensure accuracy along with 3D printing brackets to hold the pieces at the right angle to be glued. Once cut Jasmine used an acrylic cement along with the printed brackets to bond the pieces together. 
+<img width="5712" height="3213" alt="acrylic glue" src="https://github.com/user-attachments/assets/ac7130d0-51fd-48c4-9a22-8eaad116460b" />
+
+- Sean used FL Studio to split a song into different segments and created a 4x8 button matrix 
+
+- Ella planned out LEDs and code
 
 ## Design Implications:
 From all our testing, Ella has created a design implication table. An abridged version is shown here but a full version can be viewed in the excel documentation viewable [here](https://github.com/bobblejotcake/the-5-vibes/blob/571f77870b87e6381f49f2f985eb871f5b831dae/Data%20Collection/Da%20Dome%20-%20Features%20Justification%20-%20Sheet1.pdf). 
