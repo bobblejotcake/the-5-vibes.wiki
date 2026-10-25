@@ -1,5 +1,5 @@
-## Our Domain
-Our domain is enhancing the experience of familiar strangers within large scale music festivals to connect and interact with one another.
+## What is Da Dome?
+Our domain is enhancing the experience of familiar strangers within large scale music festivals to connect and interact with one another. Da Dome is our intended enhancement, allowing users to play pre-curated music tracks together by pressing matching buttons on the acrylic dome. Each row on the dome represents a different instrument, and the more people that press buttons on a certain row, the more complex the track becomes! Our user testing found notable limitations of the music festival context, such as slow internet speeds and highlighted participants who would like to connect with others but just need a reason to. Based on this, we did two rounds of Lo-Fi testing to identify the purpose of the enhancement, one round of mid-fi to identify look and feel and one Hi-Fi testing to simulate a proxy situation within a music festival. 
 
 ## User Research (Probe/Interviews/Survey)
 - In the beginning, we decided to gather interview data, survey and probe data in order to understand more of the location. The surveys and probes were conducted by Jasmine. Everyone participated in gathering interviews as shown below. 
@@ -137,14 +137,18 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 
 > Jasmine gluing layers together using 20 degree side brackets
 
-- Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons.
+- Sean used FL Studio to split a song into different segments (vocals, keys, drums and base) and created a 4x8 button matrix along with Arduino code that linked each segment of music with each layer of buttons. He also merged the code between Ella's lighting code and the matrix code. 
 
-_img of buttons setup_
+<img width="1000" height="850" alt="CroppedBoard" src="https://github.com/user-attachments/assets/300016da-cd1e-4f84-bb87-7c7d6a4aa5c1" />
+
+> Sean's attempt to cable the lights together. He originally put the same colored cables within the same column but it made it hard to identify which cable belong to which button. Thus, he make sure each "row" within a matrix column had different pairs of colored cables.
 
 - Ella put together the LEDs in parallel to light up around which buttons are pressed to give the user visual feedback along with the audio. 
-- An issue came up during setup for our testing session where setting up the LED strips took far too long. To solve this, Jasmine and Lachlan cut the strips where the two halves of the dome meet and soldered jumper cables so that setup was as simple as plugging them in.
+- An issue came up during setup for our testing session where setting up the LED strips took too long. To solve this, Jasmine and Lachlan cut the strips where the two halves of the dome meet and soldered jumper cables so that setup was as simple as plugging them in.
 
-_img of lights working_
+<img width="1200" height="1600" alt="Lights working" src="https://github.com/user-attachments/assets/4eddd3c1-e2cb-449c-87ca-f9b00598f489" />
+
+> Ella's testing of the light system
 
 ### Hi-Fi Prototype Testing
 To mimic our domain of a music festival we set up DaDome in Ella's backyard with loud, festival like music playing from inside the house. This would help us test not only how users interact with the prototype within the domain but how well DaDome would actually fit.
