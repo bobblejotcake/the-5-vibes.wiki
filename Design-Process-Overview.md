@@ -146,7 +146,8 @@ The second paper prototype was used to test the role, look and feel and a tiny b
 - Ella put together the LEDs in parallel to light up around which buttons are pressed to give the user visual feedback along with the audio. 
 - An issue came up during setup for our testing session where setting up the LED strips took too long. To solve this, Jasmine and Lachlan cut the strips where the two halves of the dome meet and soldered jumper cables so that setup was as simple as plugging them in.
 
-<img width="1200" height="1600" alt="Lights working" src="https://github.com/user-attachments/assets/4eddd3c1-e2cb-449c-87ca-f9b00598f489" />
+
+<img width="1200" height="894" alt="CroppedLights" src="https://github.com/user-attachments/assets/2b92dbf6-3621-475d-bfd3-598699a12bfe" />
 
 > Ella's testing of the light system
 
@@ -156,6 +157,11 @@ To mimic our domain of a music festival we set up DaDome in Ella's backyard with
 <img width="834" height="578" alt="LastTestingSession" src="https://github.com/user-attachments/assets/3dcde4c4-d910-435a-a1d8-76d136d31c8c" />
 
 > Testing session at Ella's house with Ella's housemate. Even with music playing to replicate a festival the sound from the dome was very clear and made for an enjoyable experience.
+
+
+<img width="3024" height="2693" alt="SetupPhotoProxy" src="https://github.com/user-attachments/assets/969803e0-eb8b-47fe-a40f-f76b049ea902" />
+
+> Sean, Ella, Lachlan and Lily at the Hi-Fi setting up the user testing. It was as this point we realised the LED lights may need to be cut in order to setup quickly during the tradeshow.
 
 ### Hi-Fi Prototype Findings
 In general, our participants seem to enjoy the fun of exploring the prototype using playful/ludic interactions.
